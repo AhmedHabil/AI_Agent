@@ -1,0 +1,15 @@
+
+openai
+python-dotenv
+langchain
+langchain-openai
+wikipedia
+fastapi
+uvicorn
+pydantic
+pytest
+langchain-community
+ddgs
+langchain-anthropic
+langchain-classic
+langchain-google-genai
